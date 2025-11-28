@@ -1,5 +1,8 @@
 Mini Word
 
+<img width="1918" height="917" alt="image" src="https://github.com/user-attachments/assets/9d34cd46-028a-4130-84e4-540099127c01" />
+
+
 Este proyecto es un editor de texto simple hecho con Python y la librería PyQt5. La idea es crear una especie de "Mini Word" que permita escribir, editar y guardar documentos de una manera fácil. No es tan avanzado como Microsoft Word, pero tiene varias funciones básicas que lo hacen bastante útil.
 
 Características principales
